@@ -57,7 +57,7 @@ The output is a header row and one tab-separated row per query:
 query	taxonomy_majority	taxonomy_confidence
 AC3300027503___Ga0255182_1000024	d_NCLDV;p_Nucleocytoviricota;c_Megaviricetes;o_Imitervirales;f_IM_01;g_g2284;s_S392	high
 GVMAG-S-1096109-37	d_NCLDV;p_Nucleocytoviricota;c_Megaviricetes;o_Pimascovirales;f_PM_01;g_g94;s_S679	high
-PkV-RF01	d_NCLDV;p_Nucleocytoviricota;c_Megaviricetes;o_Imitervirales;f_IM_19;g_NCLDV_unclassified;s_PkV-RF01	high
+PkV-RF01	d_NCLDV;p_Nucleocytoviricota;c_Megaviricetes;o_Imitervirales;f_IM_19;g_g1787;s_singleton	high
 ```
 
 Check the number of result rows:

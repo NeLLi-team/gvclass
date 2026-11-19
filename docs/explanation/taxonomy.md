@@ -34,7 +34,7 @@ The detailed `domain` through `species` columns contain taxon counts from indivi
 
 Genus and species fields can contain database identifiers such as `g1787` or `singleton`. They are reference labels rather than formal ICTV assignments. `s_singleton` is inherited from the reference taxonomy; it does not establish that the query is a new species.
 
-The example PkV-RF01 lineage includes `o_Imitervirales;f_IM_19;g_NCLDV_unclassified;s_PkV-RF01`. Its family assignment is IM_19, and the lower-rank identifiers describe its reference group. The database holds this genome under two identifiers with different genus and species labels (`g1787` and `singleton`, against `NCLDV_unclassified` and `PkV-RF01`). A marker tree that places the query at the same distance to both copies casts no vote at the genus and species ranks, so those calls come from the trees that hold only one copy. A short `avgdist` indicates a nearby reference in the marker trees; it is not a universal species boundary.
+The PkV-RF01 example falls in family `IM_19`, with genus label `g1787` and species label `singleton`. Database v2.1.0 contains two records for this genome. GVClass uses the lineage of `NCLDV__PkV-RF01` for both records, so a marker equally close to the two copies can still support the genus and species assignments. A short `avgdist` indicates a nearby reference in the marker trees. GVClass uses marker votes to assign species.
 
 The [species-tree analysis](species-tree.md) adds a nearest-reference placement based on concatenated markers. It uses overlapping marker evidence and should be interpreted alongside `taxonomy_majority`.
 
